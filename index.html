@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portofolio — leni anggraeni </title>
+  <style>
+    :root{
+      --tosca:#19c6c4;
+      --tosca-dark:#0f7d7c;
+      --bg:#041718;
+      --card:#062325;
+      --text:#e5fffe;
+      --muted:#a6dedd;
+      --radius:16px;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      background:linear-gradient(180deg,#031415,#052020);
+      color:var(--text);
+      padding:40px 16px;
+      display:flex;justify-content:center;
+    }
+    .container{width:100%;max-width:1100px}
+
+    header{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
+    nav a{
+      color:var(--muted);
+      margin-left:20px;text-decoration:none;font-weight:500;
+    }
+    nav a:hover{color:var(--tosca)}
+
+    /* Hero */
+    .hero{
+      display:grid;grid-template-columns:1fr 320px;gap:24px;margin-bottom:28px;
+    }
+    .card{
+      background:var(--card);
+      padding:24px;border-radius:var(--radius);
+      border:1px solid rgba(255,255,255,0.05);
+      box-shadow:0 6px 18px rgba(0,0,0,0.5);
+    }
+
+    .btn{
+      display:inline-block;margin-top:16px;padding:12px 20px;
+      background:var(--tosca);color:#002020;font-weight:700;
+      border-radius:12px;text-decoration:none;
+      box-shadow:0 4px 10px rgba(0,255,255,0.25);
+    }
+    .btn:hover{background:var(--tosca-dark)}
+
+    /* Profile */
+    .profile{
+      display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;
+    }
+    .photo{
+      width:150px;height:150px;border-radius:50%;
+      background:linear-gradient(135deg,var(--tosca),var(--tosca-dark));
+      display:grid;place-items:center;font-size:48px;font-weight:800;
+      color:#043333;
+    }
+    .tag{background:#0a3c3d;padding:6px 12px;border-radius:12px;font-size:13px;color:var(--muted)}
+
+    /* Projects */
+    .projects-grid{
+      display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px;
+    }
+    .project{
+      background:var(--card);padding:18px;border-radius:var(--radius);
+      border-left:4px solid var(--tosca-dark);
+      display:flex;flex-direction:column;justify-content:space-between;
+      min-height:140px;
+    }
+    .project h3{margin-bottom:8px;color:var(--tosca)}
+    .project p{color:var(--muted);font-size:14px;margin-bottom:8px}
+    .link{color:var(--tosca);text-decoration:none;font-weight:600}
+
+    /* Skills */
+    .skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    .skill{
+      background:#0a3c3d;padding:8px 12px;border-radius:12px;
+      color:var(--tosca);font-size:14px;font-weight:600;
+    }
+
+    /* Contact */
+    input,textarea{
+      background:#0d2b2c;border:1px solid #144646;color:var(--text);
+      padding:12px;border-radius:10px;
+    }
+    button{
+      background:var(--tosca);border:0;padding:12px 20px;border-radius:10px;font-weight:700;color:#003030;
+    }
+
+    footer{text-align:center;margin-top:20px;color:var(--muted);font-size:14px}
+
+    @media(max-width:900px){.hero{grid-template-columns:1fr}.projects-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.projects-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h2 style="color:var(--tosca)">leni anggraeni </h2>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <h1 style="font-size:32px;line-height:1.2">Halo, saya leni anggraeni  <span style="color:var(--tosca)"</span></h1>
+        <p style="color:var(--muted);margin-top:8px">saya seorang pelajar Smk pelita nusa jalancagak.yang sedang mempelajari tentang dunia pemrograman web</p>
+        <a class="btn" href="#projects">Lihat Proyek</a>
+
+        <div style="margin-top:20px">
+          <h3 style="color:var(--tosca)">Tentang Saya</h3>
+          <p style="color:var(--muted);margin-top:6px">Saya belajar membuat tampilan website yang menarik,saya terus belajar melalui proyek kecil, tutorial dan eksplorasi saya ingin mampu membuat website cepat  bersih dan menarik .</p>
+        </div>
+      </div>
+
+      <aside class="card profile">
+      <img src="portofolio.jpg" </images>
+        <h3>leni anggraeni </h3>
+        <div class="tag">Frontend • Tosca UI Style</div>
+        <div class="skills">
+          <div class="skill">HTML</div>
+          <div class="skill">CSS</div>
+          <div class="skill">UI Design</div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="projects" class="card">
+      <h2 style="color:var(--tosca)">Proyek Terbaru</h2>
+      <div class="projects-grid">
+        <div class="project">
+          <div>
+            <h3>Website Portfolio</h3>
+            <p>Website dengan tema biru tosca yang elegan, responsif, dan modern.</p>
+          </div>
+          <a class="link" href="#">Lihat Demo</a>
+        </div>
+
+        <div class="project">
+          <div>
+            <h3>Landing Page UI</h3>
+            <p>Tampilan landing page minimalis dengan efek smooth.</p>
+          </div>
+          <a class="link" href="#">Preview</a>
+        </div>
+
+        <div class="project">
+          <div>
+            <h3>To-do App</h3>
+            <p>Aplikasi to-do list sederhana dengan localStorage.</p>
+          </div>
+          <a class="link" href="#">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="card" style="margin-top:20px">
+      <h2 style="color:var(--tosca)">Kontak</h2>
+      <p style="color:var(--muted);margin-bottom:12px">Ingin bekerja sama? Hubungi saya lewat form berikut.</p>
+
+      <form onsubmit="alert('Contoh Form — Hubungi via email: jamaludin@example.com'); return false;" style="display:grid;gap:10px">
+        <input placeholder="Nama" />
+        <input placeholder="Email" />
+        <textarea placeholder="Pesan" rows="4"></textarea>
+        <button>Kirim</button>
+      </form>
+    </section>
+
+    <footer>© 2025 Jamaludin — Tampilan Tosca Elegan</footer>
+  </div>
+</body>
+</html>
